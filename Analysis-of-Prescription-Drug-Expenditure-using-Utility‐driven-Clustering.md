@@ -12,6 +12,9 @@ Effective management and control of drug expenditures requires the implementatio
 
 Using Medicare Part D dataset, Research adopts the design science research methodology to build utility-based clustering models for identifying high utility patterns. Specifically, we design and evaluate clustering algorithms modified to optimize a combination of technical and business metrics including within-cluster and between-cluster distances, total drug costs, and the number of unique drugs within each cluster such that the identified patterns are both technically valid and yield substantial business benefits.
 
+## **How to Cite This Research**
+If using this research, please reference:
+Iyappan, V., & Team. (2024). *Analysis of Prescription Drug Expenditure using Utility‐driven Clustering*. GitHub Wiki. Retrieved February 17, 2024, from https://github.com/Vinmathiiyappan/Research-Analysis-of-prescription-Drug/wiki/Analysis-of-Prescription-Drug-Expenditure-using-Utility%E2%80%90driven-Clustering
 
 
 ## Contributors
